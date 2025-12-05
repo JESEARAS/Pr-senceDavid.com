@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Feuille de présence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+     <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/1995/1995561.png" alt="Logo École">
+        <span>École Primaire</span>
+    </div>
+    <a href="index.html">Accueil</a>
+    <a href="ajouter-eleve.html">Ajouter Élève</a>
+    <a href="eleves.html">Liste Élèves</a>
+    <a href="presence.html">Présence</a>
+    <a href="historique.html">Historique</a>
+</nav>
+<header class="hero">
+    <div class="hero-text">
+        <h1>Bienvenue à notre École !</h1>
+        <p>Gérez facilement vos élèves, présences, absences et notes grâce à notre plateforme moderne.</p>
+        <a href="eleves.html" class="btn-primary">Voir les élèves</a>
+    </div>
+    <div class="hero-img">
+        <img src="image 4.jpg" alt="Enfants heureux">
+    </div>
+</header>
+
+<h2>Feuille de présence</h2>
+
+<table id="table-presence">
+    <tr>
+        <th>N°</th>
+        <th>Nom</th>
+        <th>Présent</th>
+        <th>Absent</th>
+        <th>Note</th>
+        <th>Observation</th>
+        <th>Action</th>
+    </tr>
+</table>
+
+<button class="save-btn" onclick="sauverPresence()">Enregistrer la présence</button>
+
+<script src="script.js"></script>
+<script>chargerPresence();</script>
+
+
+</body>
+</html>
